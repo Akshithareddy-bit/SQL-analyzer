@@ -1,0 +1,26 @@
+[
+  {
+    "text":"show all students",
+    "intent":"all_students"
+  },
+
+  {
+    "text":"display all students",
+    "intent":"all_students"
+  },
+
+  {
+    "text":"show all employees",
+    "intent":"all_employees"
+  },
+
+  {
+    "text":"employees salary greater than 50000",
+    "intent":"salary_filter"
+  },
+
+  {
+    "text":"students age greater than 18",
+    "intent":"age_filter"
+  }
+]
